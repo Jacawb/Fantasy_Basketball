@@ -9,7 +9,7 @@ cryptography==51.0.1
 distro==1.9.0
 espn_api==1.0.1
 google-auth==2.63.4
-google-genai==3.8.0
+google-genai==3.9.0
 h11==0.16.0
 httpcore2==2.3.0
 httpx2==2.3.0
