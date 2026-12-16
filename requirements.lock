@@ -8,8 +8,8 @@ charset-normalizer==3.5.3
 cryptography==51.0.1
 distro==1.9.0
 espn_api==1.0.1
-google-auth==2.63.6
-google-genai==3.9.0
+google-auth==2.63.7
+google-genai==3.10.0
 h11==0.16.0
 httpcore2==2.3.0
 httpx2==2.3.0
