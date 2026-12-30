@@ -1,7 +1,7 @@
 # Last known good package versions. Updated automatically by the daily-bot
 # workflow after each successful run; used as the fallback if the latest break.
 annotated-types==0.9.0
-anyio==4.16.0
+anyio==4.17.0
 certifi==2026.11.20
 cffi==2.1.1
 charset-normalizer==3.5.3
