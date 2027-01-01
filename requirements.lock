@@ -16,7 +16,7 @@ httpx2==2.3.0
 idna==3.15
 pyasn1==0.6.5
 pyasn1_modules==0.4.2
-pycparser==3.12
+pycparser==3.13
 pydantic==2.14.4
 pydantic_core==2.50.5
 python-dotenv==1.2.5
